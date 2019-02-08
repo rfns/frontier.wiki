@@ -1,5 +1,3 @@
-# Introduction
-
 Welcome to the Frontier wiki! Here you'll learn how configure and use the Frontier framework.
 
 But before you proceed, you should be familiar with the usage of %CSP.REST, if you don't know
